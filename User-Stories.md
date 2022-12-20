@@ -44,30 +44,6 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Address
-
-### Create Address
-* As a logged-in user, I want to create new shipping address.  
-    * When I am on the `/my-account/address-book` page:
-        * I can create new shipping address.
-
-
-### View Address
-* As a logged-in user , I want to view all address in my account.
-    * When I'm on the `/my-account/address-book` page:
-        * I can view all the shipping address I created.
-
-### Update Address
-* As a logged-in user, I want to update the information of my address.
-    * When I'm on the `/my-account/address-book` page:
-        * I can click "Update" to modify the address I posted.
-            * I can update the street, city, state and zip code of address.
-
-### Delete Address
-* As a logged-in user, I want do delete the address I created.
-    * When I'm on the `/my-account/address-book` page:
-        * I can click "Delete" to delete the address I created.
-
 ## Shopping Cart
 
 ### Add Products
@@ -111,6 +87,30 @@
 * As a logged-in user, I want to delete the order I have made.
     * When I'm on the `/my-account/my-orders` page:
         * I can click "Delete this order" to delete the record or this order.
+
+## Address
+
+### Create Address
+* As a logged-in user, I want to create new shipping address.  
+    * When I am on the `/my-account/address-book` page:
+        * I can create new shipping address.
+
+
+### View Address
+* As a logged-in user , I want to view all address in my account.
+    * When I'm on the `/my-account/address-book` page:
+        * I can view all the shipping address I created.
+
+### Update Address
+* As a logged-in user, I want to update the information of my address.
+    * When I'm on the `/my-account/address-book` page:
+        * I can click "Update" to modify the address I posted.
+            * I can update the street, city, state and zip code of address.
+
+### Delete Address
+* As a logged-in user, I want do delete the address I created.
+    * When I'm on the `/my-account/address-book` page:
+        * I can click "Delete" to delete the address I created.
 
 ## Review
 ### Create Review
