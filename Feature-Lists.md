@@ -8,12 +8,6 @@
 
 ## Core Features: 
 
-### User Address (CRUD)
-* Users can view all the addresses
-* User can add new addresses in profile
-* User can update an existing address
-* User can delete addresses on file
-
 ### Shopping Cart (CRUD)
 * Users can add products into shopping cart.
 * Users can adjust the quantity of product in the cart.
@@ -25,6 +19,12 @@
 * Users can create new orders with checking out from the shopping cart. 
 * Users can cancel orders.
 * Users can delete order in the order history.
+
+### User Address (CRUD)
+* Users can view all the addresses
+* User can add new addresses in profile
+* User can update an existing address
+* User can delete addresses on file
 
 ### Reviews (CRUD)
 * Users can view all reviews of a specific product and all reviews created by themselves.
