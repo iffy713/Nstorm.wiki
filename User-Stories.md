@@ -134,3 +134,6 @@
 * As a logged-in user, I want to delete reviews I made.
     * When I'm on the '/my-account/my-reviews' page:
         * I can delete reviews I have made.
+
+## Category
+* As a logged-in user, I want to browser the products in each category.
